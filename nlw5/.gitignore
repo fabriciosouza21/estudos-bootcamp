@@ -1,0 +1,11 @@
+# Linux
+.directory
+*~
+
+# npm
+node_modules
+package-lock.json
+yarn.lock.json
+*.sqlite
+*.log
+*.gz
